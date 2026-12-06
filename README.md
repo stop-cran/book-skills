@@ -26,7 +26,10 @@ retrieval workbench; it does not treat the audiobook workflow as its source evid
   clean, per-section Markdown files suitable for narration or any other reuse, with a
   targeted-patch-and-verify workflow for fixing OCR/extraction artifacts, plus validation
   passes (invisible/control characters, script-mixing/homoglyphs, morphological spell-check)
-  that catch defects a purely visual proofread misses.
+  that catch defects a purely visual proofread misses. The validator runs from this shared
+  checkout on any Russian or English book directory, reading the book's own
+  `text-quality.json` (language, allowlist), and exits 0 only when every check ran clean
+  (1 = findings, 2 = something could not be checked).
 - **[`audiobook-from-markdown`](.github/skills/audiobook-from-markdown/SKILL.md)** — turn
   clean Markdown into a chaptered MP3 audiobook: sentence-safe chunking, gapless PCM
   synthesis against Azure real-time TTS with AAD auth, a resilient split-and-retry pattern for

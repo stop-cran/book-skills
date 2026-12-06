@@ -1,0 +1,7 @@
+# Spell-check engines for validate_text_quality.py (the other checks need only Python 3.11+).
+# Install into the environment that runs the validator and its tests:
+#   python -m pip install -r requirements.txt
+# Verified with pymorphy3 2.0.6, pymorphy3-dicts-ru 2.4.417150.4580142, pyspellchecker 0.9.1.
+pymorphy3
+pymorphy3-dicts-ru
+pyspellchecker
